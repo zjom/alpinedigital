@@ -2,7 +2,13 @@
 
 Alpine Digital's site: one trust-building page for the company behind Mortar.
 SvelteKit 3, Tailwind v4, prerendered, on Cloudflare Workers. `README.md`
-covers running and deploying; `PRODUCT.md` who it is for.
+covers running and deploying.
+
+Who the site is for, what it may claim and its brand commitments are in the
+Linear document "alpinedigital.com.au site brief"
+(https://linear.app/alpinedigital/document/alpinedigitalcomau-site-brief-551aa18a1cb4).
+Read it before changing copy or design, and give it to any design skill that
+asks for a product brief.
 
 Run commands through `nix develop -c` (or direnv): `pnpm dev`, `pnpm check`,
 `pnpm exec oxfmt .`, `pnpm build`.
@@ -34,6 +40,6 @@ www/                 a second worker: www → the bare domain
 - **The page reads in full without JavaScript**, and motion respects
   `prefers-reduced-motion`.
 - **Don't guess a person's pronouns in copy.** Use the name.
-- **Plans start in Linear.** Plans, research, ideas and todos go in Linear
-  (workspace alpinedigital), not in this repo. Docs here are only about the
-  code: README, CLAUDE.md and the site brief in PRODUCT.md.
+- **Plans start in Linear.** Plans, research, ideas, todos, product briefs and
+  specs go in Linear (workspace alpinedigital), not in this repo. Docs here
+  are only about the code: `README.md` and `CLAUDE.md`.
