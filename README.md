@@ -21,16 +21,11 @@ node scripts/shots.mjs http://localhost:5173 .shots   # the page, desktop and ph
 node scripts/og.mjs   # static/og.png, the link-preview card, after the logo changes
 ```
 
-## Before launch
+## Plans
 
-Fill these in `src/lib/company.ts`. An empty field is not shown.
-
-- `abn`: once set, the footer shows it and links it to ABN Lookup.
-- `location`: the company's city and state.
-- Make sure `hello@alpinedigital.com.au` receives mail (Cloudflare Email
-  Routing on the zone will do).
-- The page tells events in an order (the pharmacy jobs, then The Pharmacy
-  Network's systems, then Mortar). Check it is how it happened.
+Plans, todos and launch checklists live in Linear, in the Alpine Digital
+team's "Company setup and the DMS agreement" project (issue ALP-109 for the
+site). This repo keeps only docs about the code.
 
 ## Deploy
 
