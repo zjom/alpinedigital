@@ -34,3 +34,6 @@ www/                 a second worker: www → the bare domain
 - **The page reads in full without JavaScript**, and motion respects
   `prefers-reduced-motion`.
 - **Don't guess a person's pronouns in copy.** Use the name.
+- **Plans start in Linear.** Plans, research, ideas and todos go in Linear
+  (workspace alpinedigital), not in this repo. Docs here are only about the
+  code: README, CLAUDE.md and the site brief in PRODUCT.md.
